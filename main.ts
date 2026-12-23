@@ -1,4 +1,4 @@
-// Validator for the boost-x-daily-20261222-2000 entry.
+// Validator for the boost-x-daily-20261222-2000 entry (posts live).
 //
 // The entry itself is four quote posts on X, each answering a
 // different @makefunai pool post (id 2134386836470653401 or later)

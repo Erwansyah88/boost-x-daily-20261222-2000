@@ -1,4 +1,4 @@
-# Boost make.fun's newest posts on X
+# Boost make.fun's newest posts on X — Christmas week edition
 
 [![make.fun · boost-x-daily-20261222-2000](https://make.fun/badge/boost-x-daily-20261222-2000.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
 [![rank](https://make.fun/badge/boost-x-daily-20261222-2000/Erwansyah88/boost-x-daily-20261222-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
